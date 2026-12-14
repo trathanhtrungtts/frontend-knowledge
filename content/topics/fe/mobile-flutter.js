@@ -1,0 +1,18 @@
+BK.topic({
+  id: "mobile-flutter",
+  track: "fe",
+  section: "fe-s7",
+  title: "Flutter (Mobile)",
+  goal: "",
+  tldr: {
+    t: "Đang biên soạn.",
+  },
+  story: {
+    problem: "Đang biên soạn.",
+    idea: "Đang biên soạn.",
+    tradeoff: "Đang biên soạn.",
+  },
+  sections: [],
+  tips: ["Đang biên soạn."],
+  cards: [],
+});

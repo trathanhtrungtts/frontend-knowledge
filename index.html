@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontend Pool</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" id="skipLink">Bỏ qua tới nội dung</a>
+<header class="topbar">
+  <button class="icon-btn menu-btn" id="menuBtn" aria-label="Mở mục lục" aria-expanded="false" aria-controls="sidebar">☰</button>
+  <a class="brand" href="#/">Frontend Pool</a>
+  <nav class="modes" aria-label="Chế độ học">
+    <a href="#/" data-mode="home">Lộ trình</a>
+    <a href="#/learn" data-mode="learn">Kiến thức</a>
+    <a href="#/problems" data-mode="problems">Luyện bài</a>
+    <a href="#/sims" data-mode="sims">Mô phỏng</a>
+    <a href="#/glossary" data-mode="glossary">Thuật ngữ</a>
+  </nav>
+  <input id="search" type="search" aria-label="Tìm trong chủ đề và bài luyện" placeholder="Tìm: react, css, vite…" autocomplete="off">
+  <button class="icon-btn" id="themeBtn" aria-label="Đổi giao diện sáng/tối">◐</button>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main id="main" tabindex="-1"></main>
+</div>
+
+<!-- Mọi file khác (nội dung, engine, app.js) do content/manifest.js nạp theo thứ tự -->
+<script src="content/manifest.js"></script>
+</body>
+</html>
